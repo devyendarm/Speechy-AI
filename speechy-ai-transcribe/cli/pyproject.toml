@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speechy-transcribe"
+version = "0.1.0"
+description = "Voice transcription tool with high accuracy"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Devyendar Maganti", email = "devyendar@example.com"}
+]
+dependencies = [
+    "faster-whisper>=1.0.0",
+    "ctranslate2>=4.4,<5",
+    "click>=8.1",
+    "numpy>=1.24",
+    "sounddevice>=0.4.7",
+    "webrtcvad>=2.0.10",
+]
+
+[project.scripts]
+speechy-transcribe = "speechy_transcribe.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/devyendarm/Speechy-AI"
+Repository = "https://github.com/devyendarm/Speechy-AI"
+
+[tool.setuptools]
+packages = ["speechy_transcribe"]
